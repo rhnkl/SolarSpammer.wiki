@@ -5,7 +5,7 @@ Table of contents
     - [[Script based]]
       - [[Script based#heres-how-to-use-the-script-based-spammer]]
       - [[Script based#inputs]]
-        - (Randomize time)[[Script based#randomize-time]]
+        - [[Script based#randomize-time]](Randomize time)
         - [[Script-based#message-block-size]]
         - [[Script-based#time-between-messages]]
         - [[Script-based#select-script-file]]
